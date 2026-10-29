@@ -107,7 +107,10 @@ In a filled instance:
   write-up happens only on an explicit ask, so an intake session may
   legitimately end with nothing built. A written-up slice carries every
   build-time decision explicitly, because the model that executes it may be
-  weaker or cheaper than the one that planned it.
+  weaker or cheaper than the one that planned it. Each user-visible acceptance
+  criterion names its observer and whether the executing session has that
+  environment. If only the owner or an external service can observe it, name
+  the action; an unobservable criterion is not passed.
 - When this project treats a downloaded artifact as project input, content, not
   transport, decides success. Before using, indexing, accepting a checksum as
   input, or reporting it acquired, check its actual content against what it
@@ -191,6 +194,7 @@ A standing goal has five normative elements:
 1. **Outcome** — the concrete result that ends the run.
 2. **Scope** — the already-written-up roadmap slice or ordered slice sequence
    and the project documents that govern it; it never invents slice details.
+   Qualify cross-project references and resolve ambiguous ownership before work.
 3. **Bounds** — what the executor must not touch or decide, including adjacent
    slices, workshop and inbox material, prohibited cleanup, and owner gates.
 4. **Verify** — the checks that prove the outcome and each slice's acceptance
@@ -258,6 +262,13 @@ standing convention and is never pushed at all.
 - Check `inbox/` near the start of relevant work sessions.
 - Treat every file in `inbox/` except `README.md` as pending intake, and follow
   the project-specific rules in `inbox/README.md`.
+- Read a batch’s `COMMENTS.md` before processing it; it is context within
+  current authorization, travels with the batch, and does not govern unrelated
+  later material. See `inbox/README.md` for scope and conflicts.
+- A session export sent to carry context may be deleted from inbox or staging
+  after mining and recording its durable contents; the removing commit says
+  what was taken. Keep load-bearing evidence. Provider exports and transcripts
+  kept as this project’s subject data remain protected by their own rules.
 - No work happens in the inbox. It is a drop point, not a workspace: move
   material to `staging/` to work on it, then on to its durable destination.
 - Sweep the inbox toward empty. Anything left in it should be deliberate pending
@@ -329,7 +340,9 @@ standing convention and is never pushed at all.
 
 - `workshop/` is a tracked, no-commitment holding pen for ideas about this
   project that are not yet `ROADMAP.md` slices. It is readable: you may read it,
-  add idea files, and help develop them. See `workshop/README.md`.
+  add idea files, and help develop them. See `workshop/README.md`. Work the
+  owner has committed to belongs in `ROADMAP.md` at Proposed, even without a
+  date or design; record open questions without inventing answers.
 - Capture an idea as one `kebab-case-name.md` file; use the gitignored
   `workshop/scratch/` lane for half-thoughts not worth a file yet.
 - Relate ideas with `[[other-idea]]` links rather than grading them by maturity
@@ -388,6 +401,13 @@ standing convention and is never pushed at all.
   `alkahest/<child>/` keeps working papers for a deliverable that remains here,
   with no stamp, flow folders, or roadmap. A child outside those lanes is a
   deliberate path deviation, not silent conformity.
+- Keep identifiers local and name or link the owning document for cross-project
+  roadmap, decision, hardening, and other project-owned identifiers in new and
+  next-touched live references, including dockets, goals, handoffs, and commits.
+  Across repositories identify project and document unambiguously. Resolve
+  uncertain ownership from the source and instruction, asking if still unclear.
+  Do not backfill historical records; update live addresses on child moves while
+  preserving identifiers. An alkahest references its parent’s owning queue.
 - If a child is added or changes ownership shape, update the parent boundary,
   child pointer, live references, and Subproject Reciprocity result together.
   A pointer is a link, never a link plus a copied summary.

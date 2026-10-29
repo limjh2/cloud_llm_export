@@ -125,6 +125,13 @@ A handoff should contain:
 Keep durable facts and decisions in tracked project documents. The handoff
 should point to them and remain short enough to paste as a starting prompt.
 
+For cross-project task references, name or link the owning project and document
+for roadmap, decision, hardening, and other local identifiers. Resolve ambiguous
+ownership from the source and current instruction, asking if still unclear.
+Apply this to new and next-touched live references; preserve historical records
+and local identifiers, update live addresses on child moves, and have an
+alkahest reference its parent’s owning queue without a copied summary.
+
 Every handoff must start with this guard, verbatim:
 
 ```text

@@ -5,7 +5,8 @@
 This is the project's idea workshop — the athanor: a tracked holding pen for
 ideas that carry **no commitment**. An idea here might become a roadmap slice,
 might inspire something else that does, or might go nowhere. All three are fine.
-Putting something here promises nothing — it is the stage *before* a
+Work the owner has committed to belongs in `ROADMAP.md` at Proposed, even
+without a date or design. Putting something here promises nothing — it is the stage *before* a
 `ROADMAP.md` slice, where a thought can sit without being scheduled.
 
 ```text

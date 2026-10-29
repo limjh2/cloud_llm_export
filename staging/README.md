@@ -19,6 +19,9 @@ having no exit for multi-session work. This folder is that exit.
   cannot say where a file is going, it does not belong here: un-triaged material
   goes back to `inbox/`, and something that turned out to be an idea rather than
   material becomes a `workshop/` idea file.
+- A Proposed roadmap entry for committed work is a named destination; the
+  entry names the supporting material waiting here. A mined session export may
+  name deletion as its destination, subject to `inbox/README.md`.
 - Keep the folder small enough to read at a glance. A staging folder nobody can
   summarize has stopped being a transit lane.
 - Note the destination in the file or in the project's own notes when the

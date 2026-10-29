@@ -1,14 +1,16 @@
 # trismegistus Provenance
 
-trismegistus-Version: 10.7.0
+trismegistus-Version: 10.14.0
 
 - **Role:** Public, content-free reference-collection template
 - **Origin archetype:** `reference_collection_foundation`, adapted for immutable
   directory-valued export sets
 - **Scaffolded:** not recorded (the original stamp carried no date, and the
   template's own audit rejects the dates involved as private-instance tokens)
-- **Last upgraded:** 2026-08-21
+- **Last upgraded:** 2026-10-29
 - **Source kit:** trismegistus deployable kit
+
+git-workflow: solo-main
 
 ## How To Read This
 
@@ -108,6 +110,9 @@ this non-code source collection. See `DECISION_LOG.md` D004.
 Parts of the copied `trismegistus/` folder removed as this project took over
 their function. Newest first.
 
+- [2026-10-29] Removed the re-supplied 10.14.0 kit after reconciling its
+  applicable guidance and verifying redundancy; it was ignored and untracked.
+
 - [2026-08-21] Removed the re-supplied 10.7.0 kit in full under the
   10.0.0 upgrade-time atrophy rule. The 10.4.0–10.6.x upgrade-procedure
   changes and the 10.7.0 downloaded-input rule were reconciled into the
@@ -137,6 +142,10 @@ their function. Newest first.
   permanent parts were created directly at the project root.
 
 ## Upgrade History
+
+- [2026-10-29] Upgraded 10.7.0 -> 10.14.0: adopted observer, intake,
+  committed-work routing and qualified cross-project reference guidance;
+  confirmed the completion contract and kept optional explainer offers off.
 
 - [2026-08-21] Upgraded 10.3.0 -> 10.7.0: adopted the 10.4.0 completion and
   declaration-driven publication contract, 10.5.0 post-condition and inbox

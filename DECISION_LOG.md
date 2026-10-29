@@ -189,3 +189,15 @@
   `decisions/` folder stays empty in this public template, and the source
   workspace holds the canonical evidence. No stamp, instruction, or tooling
   change results.
+
+## D012 — Trismegistus 10.14.0 upgrade applicability
+
+- Status: Active
+- Date: 2026-10-29
+- Decision: Adopt the 10.8.0–10.14.0 applicable upgrade, observer, intake,
+  and cross-project reference guidance. Leave optional explainer offers off;
+  no owner choice has enabled them. Preserve provider exports as subject data.
+- Rationale: The template has no checklist, subprojects, or GUI and no owner
+  declaration for explainer offers. Its existing completion contract is in
+  `AGENTS.md` under Git Workflow; no terminal-check carry is required without
+  a checklist. Session context exports are distinct from protected holdings.
