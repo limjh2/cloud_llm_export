@@ -201,3 +201,22 @@
   declaration for explainer offers. Its existing completion contract is in
   `AGENTS.md` under Git Workflow; no terminal-check carry is required without
   a checklist. Session context exports are distinct from protected holdings.
+
+## D013 — Trismegistus 10.15.0 upgrade applicability
+
+- Status: Active
+- Date: 2026-11-05
+- Decision: Adopt 10.15.0: every displayed docket action ends in a
+  continuation prompt or a named no-prompt reason (**Nothing queued**,
+  **External wait**, or **Owner action**), merged into the `AGENTS.md` docket
+  bullets. Decline 10.14.1, which adds input-method checks to the stamp's
+  **GUI verification** bullet: this template's stamp carries no such bullet
+  because it has no user interface, and D004 already declines the GUI
+  conventions.
+- Rationale: The docket contract is already part of this project's root
+  guidance, and a content-free template with an empty queue is exactly the
+  case **Nothing queued** names. The 10.14.1 change applies only to a stamp
+  that carries the GUI bullet.
+- Consequence: `TRISMEGISTUS.md` and `PROJECT_STATUS.md` identify 10.15.0; no
+  protocol heading, script, or flow-folder README changes. The re-supplied kit
+  is removed after verification under the upgrade-time atrophy rule.

@@ -142,7 +142,8 @@ In a filled instance:
 - “What's next?” returns one compact Next action, its reason, blocker or
   `none`, and the smallest labeled continuation prompt when a legal advance
   exists. If no local action can clear the blocker, say **no local next action**
-  and emit no continuation prompt. “What's on the docket?” is the full view:
+  and give its no-prompt reason instead of a continuation prompt. “What's on
+  the docket?” is the full view:
   one Next item and at most three Following items when legal work exists, plus
   only the nonempty Owner input, Waiting, Intake, and Background sections.
   `/docket` is an optional read-only alias where the harness supports it.
@@ -151,6 +152,19 @@ In a filled instance:
   required**. Only an exact later prompt for a displayed item labeled Simple
   prompt or Short approval, with no displayed blocker, can authorize work; a
   docket request never does.
+- Every displayed action ends in exactly one of a continuation prompt or a
+  no-prompt reason, by name with one plain sentence: **Nothing queued**
+  (nothing `Active` or `Proposed`, no pending intake, no required hardening or
+  gate), **External wait** (outside authority or state that no local action
+  can clear), or **Owner action** (something only the owner can do outside a
+  message, spelled out under Owner input). A view with no Next item states its
+  reason once; a Waiting item needs none of its own. **Nothing queued** is not
+  **no local next action**: nothing is blocked, and the docket does not promote
+  a workshop idea or start a pass to fill the view. A blocker a gate or a
+  message can collect always gets a prompt: for **Gate required**, the message
+  that orders the gate; for **Clarification required**, the recommended answer
+  with the question under Owner input, or a gate on the question when no option
+  can be recommended. **Owner action** therefore never names a decision.
 - Keep a blocked item under Waiting when no local action can clear it. Label an
   unchanged dependency outside this project **External wait**; do not present
   an observational recheck or a recurring hardening pass as its unblocker.

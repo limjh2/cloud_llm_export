@@ -2,7 +2,7 @@
 
 > **PUBLIC TEMPLATE — NO EXPORTS**
 
-**Status:** Stable content-free template, on trismegistus 10.14.0
+**Status:** Stable content-free template, on trismegistus 10.15.0
 
 The reusable structure, empty TSV schemas, validator, publication audit, and
 blocking pre-push hook are present. No collection-specific state belongs here.
@@ -17,7 +17,7 @@ tracked with its README, template, ignore rule, and scratch placeholder.
 
 The project is fully assimilated: no `trismegistus/` kit copy remains, and
 `AGENTS.md` plus the permanent parts carry everything it supplied. The
-`TRISMEGISTUS.md` Atrophy Log records the 10.14.0 kit's re-supply and removal.
+`TRISMEGISTUS.md` Atrophy Log records the 10.15.0 kit's re-supply and removal.
 
 The 10.7.0 upgrade adopted the current upgrade-completion and downloaded-input
 guidance. This public template has no network acquisition path or downloaded
@@ -32,6 +32,9 @@ The project has no user interface, so the GUI, localization, and
 The 10.14.0 upgrade adds intake context and session-export handling, observer
 requirements for new slice write-ups, and qualified cross-project references.
 The optional explainer-offer convention remains off.
+
+The 10.15.0 upgrade gives every docket action either a continuation prompt or
+a named no-prompt reason; an empty template queue reads **Nothing queued**.
 
 The next normal action is maintenance of generic policy or tooling. Real export
 intake occurs only in a separate local-only instance.
