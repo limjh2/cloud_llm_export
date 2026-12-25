@@ -26,6 +26,15 @@ Before any change, read in order:
 5. `FORMAT.md` for placement and integrity rules
 6. `MEMORY.md`
 
+The root `README.md` is written for the people who browse or instantiate this
+template: what it is, how to set up a private instance, what that requires, and
+where to start. It links to the documents above and does not repeat them.
+User-facing setup lives there; verification commands stay where this file
+records them. Whether a project instantiated from this template has such an
+audience is its owner's call. A remote or a package manifest is a reason to
+ask, not the answer, and a project whose only readers are its agents needs no
+root README.
+
 If a `trismegistus/` folder exists at the project root, it is temporary kit
 guidance — not template structure — to be absorbed into this project's own
 documents and then deleted. Before scaffolding or architectural work, read its
@@ -111,6 +120,33 @@ In a filled instance:
   criterion names its observer and whether the executing session has that
   environment. If only the owner or an external service can observe it, name
   the action; an unobservable criterion is not passed.
+- Before writing a plan or writing up a slice, check your reading of the
+  request against what this project has already decided. Raise another reading
+  with the owner only when it is plausible and would materially change the
+  outcome, scope, or risk. A clear request gets no list of assumptions, a
+  settled preference is not reopened, and capturing an ask or an idea needs no
+  such check.
+- Pause work for a choice only when the choice is the owner's: for example,
+  the result they want, permission, a risk they would carry, or a costly
+  tradeoff. Make reversible implementation choices within the approved scope
+  yourself. Ask a single question in chat; for several, suggest a decision gate
+  and raise it only when asked. Pause only the affected work and continue other
+  authorized work, unless a stricter rule, such as a hard owner gate or a
+  standing goal's slice order, stops more. A recommendation or silence grants
+  no permission, and an answer to a question does not authorize building a
+  slice.
+- Check that the checks could fail. For a consequential claim, or a check that
+  measures the result indirectly, name a **plausible wrong result** the planned
+  checks would still pass, and plan the smallest observation that would expose
+  it. Before calling the work done, compare that same case with what actually
+  ran. A plan written without one is not rewritten; make the comparison at
+  completion. Where a direct check already exposes the error, nothing more is
+  owed. Every acceptance criterion still needs its own evidence.
+- Record what the three rules above change, and only that, in the plan,
+  decision, or verification step it changed. Evidence still missing goes in the
+  Unverified list with the observation that would settle it; the list never
+  stands in for an unmet acceptance criterion. Do not write that nothing was
+  found.
 - When this project treats a downloaded artifact as project input, content, not
   transport, decides success. Before using, indexing, accepting a checksum as
   input, or reporting it acquired, check its actual content against what it
@@ -192,6 +228,9 @@ In a filled instance:
   stamp must agree when the owner explicitly declares it.
 - Update `ROADMAP.md`, `PROJECT_STATUS.md`, and `DECISION_LOG.md` when status or
   rationale changes.
+- Keep a short Unverified list in `PROJECT_STATUS.md`: each change nobody has
+  watched work, with what would confirm it. Remove an item once it is observed
+  working.
 - A slice is done only when acceptance criteria are met, verification has run,
   durable documents are updated, any needed decision entry exists, a coherent
   commit is made, and the next step is clear.
@@ -431,6 +470,10 @@ standing convention and is never pushed at all.
 - Write a session handoff only after the user explicitly requests a checkpoint
   or closeout. It is an ordinary `output/` file, named
   `YYYY-MM-DDTHHMMSS±HHMM-session-handoff.md`.
+- An ordinary session end needs neither: commit, and leave the canonical
+  documents true, including the Unverified list in `PROJECT_STATUS.md`. A
+  handoff earns its cost when work stops partway or the next session is a
+  different model or harness.
 - `output/` holds artifacts addressed to the user and artifacts addressed to an
   agent, and leans toward the former; a handoff is the latter kind. So is an
   `inbox/` message, almost always — an inbox is processed by the agent working
@@ -442,6 +485,7 @@ standing convention and is never pushed at all.
 - A handoff is not current instructions unless the user names or pastes it — and
   it is not stale merely because nobody read it. Mention an unprocessed handoff
   rather than discarding or overwriting it.
+- These rules apply whichever tool or skill writes the handoff.
 
 ## trismegistus Assimilation
 

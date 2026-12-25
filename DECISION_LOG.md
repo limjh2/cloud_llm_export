@@ -220,3 +220,24 @@
 - Consequence: `TRISMEGISTUS.md` and `PROJECT_STATUS.md` identify 10.15.0; no
   protocol heading, script, or flow-folder README changes. The re-supplied kit
   is removed after verification under the upgrade-time atrophy rule.
+
+## D014 — Trismegistus 10.18.0 upgrade applicability
+
+- Status: Active
+- Date: 2026-12-25
+- Decision: Adopt 10.16.0 (a root README is for people, and the owner decides
+  whether a project has that audience), 10.17.0 (an ordinary session end needs
+  no handoff; an In Flight heading; an Unverified list in `PROJECT_STATUS.md`),
+  and 10.18.0 (check the reading before planning, pause only for the owner's
+  choices, and name a plausible wrong result). Leave the existing root
+  `README.md` as written and start no Unverified list, as those releases direct.
+- Rationale: All three change permanent root guidance that this template
+  already carries and passes on to private instances. None has a named
+  migration, and none conflicts with the publication boundary.
+- Consequence: `AGENTS.md` and `HANDOFF_PROTOCOL.md` carry the new guidance,
+  with the README paragraph worded for this template. `README.md` still repeats
+  the two verification commands that `AGENTS.md` also records; that overlap
+  with the 10.16.0 rule is reported to the owner, not resolved here. No script,
+  protocol heading in `AGENTS.md`, or flow-folder README changes. The
+  re-supplied kit is removed after verification under the upgrade-time atrophy
+  rule.

@@ -32,9 +32,52 @@ instance — which may name providers, deliveries, or verification results — o
 the publication path. A handoff written against this public template stays
 generic regardless, because everything in this repository does.
 
+These rules govern every session handoff in the project, whichever tool or
+skill writes it: where it goes, the guard header it opens with, and the rule
+against reading back or overwriting an earlier one.
+
+## When A Handoff Earns Its Cost
+
+An ordinary session end needs no closeout and no handoff. When a slice is
+finished, git holds the commit and the working-tree state, `PROJECT_STATUS.md`
+holds current state, `ROADMAP.md` holds the queue, and the docket derives the
+next action from them. A handoff written then repeats those facts as an
+untracked snapshot. End the session by committing and leaving the canonical
+documents true, including the Unverified list below, as the working rules
+already require.
+
+A handoff earns its cost in two cases:
+
+- **Work stops partway.** Half-applied changes, an open hypothesis, an approach
+  tried and ruled out, a service or download left running. This is session
+  state the canonical documents should not hold: `PROJECT_STATUS.md` says where
+  the project stands, not what was in the air when a session ended.
+- **The next session is a different model or harness.** A pasteable launch
+  prompt helps a receiver that may not route itself through the canonical
+  documents, a smaller model above all.
+
+The user decides. A handoff is still written only on an explicit request, and
+nothing here forbids one at a clean boundary; what this section rules out is the
+assumption that every session end needs one.
+
+## Unverified Work
+
+`PROJECT_STATUS.md` keeps a short **Unverified** list: changes nobody has
+watched work, each with what would confirm it. Add an item at any session end
+that leaves one, not only at a closeout, and remove it once someone observes
+the change working. The list exists while it has an item; an empty one may be
+removed.
+
+This is the Closeout Contract's third rule carried past the closeout:
+`completed` means observed working, and nothing else earns the word. In a
+closeout, the handoff keeps its own Unverified heading as the Contract
+requires, and the status file says the same thing.
+
 ## Writing A Handoff
 
 Write one only after the user explicitly requests a checkpoint or closeout.
+"When A Handoff Earns Its Cost" above says which session ends warrant that
+request.
 
 Do not inspect an existing handoff to work out the next name. Generate a fresh
 timestamp from the current clock and create a new file. If the destination
@@ -50,7 +93,8 @@ handoffs away.
 1. Finish or stop the active slice at a coherent boundary.
 2. Run the relevant verification — for this project, `python scripts/validate.py`
    and `python scripts/audit_public_tree.py`.
-3. Update `PROJECT_STATUS.md`, `ROADMAP.md`, and `DECISION_LOG.md` as needed.
+3. Update `PROJECT_STATUS.md` (including its Unverified list), `ROADMAP.md`,
+   and `DECISION_LOG.md` as needed.
 4. Check `git status` and commit the coherent durable checkpoint unless the
    user explicitly asked not to commit.
 5. Confirm the resulting commit ID and any intentional remaining changes.
@@ -118,6 +162,9 @@ A handoff should contain:
 - the canonical documents to read first
 - the checkpoint commit ID and working-tree state
 - a short current-state summary
+- what is in flight, when work stopped partway: what is half done, what was
+  tried and ruled out and why, and what is still running — or "None" at a clean
+  boundary
 - one concrete next task
 - acceptance criteria and verification commands
 - unresolved decisions or explicit cautions
@@ -185,6 +232,12 @@ cd /absolute/path/to/project
 ## Current State
 
 <One short paragraph. Keep durable details in the canonical project documents.>
+
+## In Flight
+
+<When work stopped partway: what is half done, what was tried and ruled out and
+why, and what is still running (a server, a download, a background job). Write
+"None" if the session ended at a clean boundary.>
 
 ## Completed (observed working)
 

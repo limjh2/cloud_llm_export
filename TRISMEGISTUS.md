@@ -1,13 +1,13 @@
 # trismegistus Provenance
 
-trismegistus-Version: 10.15.0
+trismegistus-Version: 10.18.0
 
 - **Role:** Public, content-free reference-collection template
 - **Origin archetype:** `reference_collection_foundation`, adapted for immutable
   directory-valued export sets
 - **Scaffolded:** not recorded (the original stamp carried no date, and the
   template's own audit rejects the dates involved as private-instance tokens)
-- **Last upgraded:** 2026-11-05
+- **Last upgraded:** 2026-12-25
 - **Source kit:** trismegistus deployable kit
 
 git-workflow: solo-main
@@ -110,6 +110,11 @@ this non-code source collection. See `DECISION_LOG.md` D004.
 Parts of the copied `trismegistus/` folder removed as this project took over
 their function. Newest first.
 
+- [2026-12-25] Removed the re-supplied 10.18.0 kit in full under the 10.0.0
+  upgrade-time atrophy rule, after byte-identity, the Stamp Instruction Check
+  (15 headings, no MISS), and both project checks passed; it was ignored and
+  untracked, and no modified or unrecognized part was present.
+
 - [2026-11-05] Removed the re-supplied 10.15.0 kit in full under the 10.0.0
   upgrade-time atrophy rule, after byte-identity, the Stamp Instruction Check
   (15 headings, no MISS), and both project checks passed; it was ignored and
@@ -147,6 +152,11 @@ their function. Newest first.
   permanent parts were created directly at the project root.
 
 ## Upgrade History
+
+- [2026-12-25] Upgraded 10.15.0 -> 10.18.0: adopted the root README audience
+  rule, the narrowed closeout handoff with its In Flight heading and the
+  Unverified list, and the assumption, owner-choice, and plausible-wrong-result
+  rules in `AGENTS.md` and `HANDOFF_PROTOCOL.md` (see D014).
 
 - [2026-11-05] Upgraded 10.14.0 -> 10.15.0: adopted the docket no-prompt
   reasons (Nothing queued, External wait, Owner action) in `AGENTS.md`;
