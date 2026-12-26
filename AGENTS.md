@@ -26,14 +26,8 @@ Before any change, read in order:
 5. `FORMAT.md` for placement and integrity rules
 6. `MEMORY.md`
 
-The root `README.md` is written for the people who browse or instantiate this
-template: what it is, how to set up a private instance, what that requires, and
-where to start. It links to the documents above and does not repeat them.
-User-facing setup lives there; verification commands stay where this file
-records them. Whether a project instantiated from this template has such an
-audience is its owner's call. A remote or a package manifest is a reason to
-ask, not the answer, and a project whose only readers are its agents needs no
-root README.
+`README.md` says what this template is and how to set up a private instance from
+it. Verification commands are recorded in this file.
 
 If a `trismegistus/` folder exists at the project root, it is temporary kit
 guidance — not template structure — to be absorbed into this project's own
@@ -228,6 +222,19 @@ In a filled instance:
   stamp must agree when the owner explicitly declares it.
 - Update `ROADMAP.md`, `PROJECT_STATUS.md`, and `DECISION_LOG.md` when status or
   rationale changes.
+- `WHAT_IS_THIS.md` at the project root is written for this project's owner, to
+  open after forgetting the project or one of its features. In plain language
+  and about one screen, it says what this is, why it was made, what it can do
+  (or what is in it, where the project is not a program), how to open or use
+  it, and what is going on now. The last part is a few dated lines: active
+  work, queued work, and anything waiting on the owner. Where the file exists,
+  refresh those lines and their date in the same commit that changes the status
+  or the roadmap queue, and update the other parts when a change makes them
+  untrue. It is a summary, never a source: the documents under `## Read First`
+  win any disagreement, and you do not take the project's state from it. Invent
+  nothing; where neither the documents nor the owner say why the project was
+  made, write that it is not recorded. If the file is missing, create it only
+  when the owner asks.
 - Keep a short Unverified list in `PROJECT_STATUS.md`: each change nobody has
   watched work, with what would confirm it. Remove an item once it is observed
   working.

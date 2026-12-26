@@ -162,6 +162,8 @@ A handoff should contain:
 - the canonical documents to read first
 - the checkpoint commit ID and working-tree state
 - a short current-state summary
+- what was completed, meaning observed working, and what was observed
+- what is unverified, and what would confirm it — or "None"
 - what is in flight, when work stopped partway: what is half done, what was
   tried and ruled out and why, and what is still running — or "None" at a clean
   boundary

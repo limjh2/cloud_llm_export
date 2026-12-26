@@ -1,13 +1,13 @@
 # trismegistus Provenance
 
-trismegistus-Version: 10.18.0
+trismegistus-Version: 10.19.1
 
 - **Role:** Public, content-free reference-collection template
 - **Origin archetype:** `reference_collection_foundation`, adapted for immutable
   directory-valued export sets
 - **Scaffolded:** not recorded (the original stamp carried no date, and the
   template's own audit rejects the dates involved as private-instance tokens)
-- **Last upgraded:** 2026-12-25
+- **Last upgraded:** 2026-12-26
 - **Source kit:** trismegistus deployable kit
 
 git-workflow: solo-main
@@ -110,6 +110,9 @@ this non-code source collection. See `DECISION_LOG.md` D004.
 Parts of the copied `trismegistus/` folder removed as this project took over
 their function. Newest first.
 
+- [2026-12-26] Removed the reintroduced 10.19.1 kit under upgrade-time atrophy
+  after its deltas were adopted and verified.
+
 - [2026-12-25] Removed the re-supplied 10.18.0 kit in full under the 10.0.0
   upgrade-time atrophy rule, after byte-identity, the Stamp Instruction Check
   (15 headings, no MISS), and both project checks passed; it was ignored and
@@ -152,6 +155,11 @@ their function. Newest first.
   permanent parts were created directly at the project root.
 
 ## Upgrade History
+
+- [2026-12-26] Upgraded 10.18.0 -> 10.19.1: adopted the owner's overview rule
+  for `WHAT_IS_THIS.md`, withdrew the 10.16.0 root README paragraph, and added
+  completed and unverified work to the handoff content rules. No named
+  migration.
 
 - [2026-12-25] Upgraded 10.15.0 -> 10.18.0: adopted the root README audience
   rule, the narrowed closeout handoff with its In Flight heading and the
